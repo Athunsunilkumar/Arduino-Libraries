@@ -1,0 +1,17 @@
+﻿# --- system junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.bak
+
+# --- secrets: never upload these ---
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
