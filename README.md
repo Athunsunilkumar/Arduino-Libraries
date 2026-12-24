@@ -5,6 +5,7 @@ Arduino libraries by [Athun Sunilkumar](https://github.com/athunsunilkumar), for
 | Library | Board | What it does |
 |---|---|---|
 | [**delta_asda**](delta_asda) | ESP32 | Control Delta ASDA-A2 servo drives over RS485 (Modbus ASCII): position moves, position read-back and homing |
+| [**delta_asda_can**](delta_asda_can) | ESP32, Teensy 4.x | Control Delta ASDA servo drives over CANopen: homing, speed/acceleration profiles and absolute position moves |
 
 ## Install a library
 
